@@ -13,7 +13,7 @@
 
 * 🖥️  See my portfolio [here](https://jasonaw.vercel.app/)
 * 🚀  I'm currently working on Solidity, DeFi and [Solana](http://https://solana.com/)
-* 🤝  I'm open to collaborating on Whale Hunting 🔫 and DeFi
+* 🤝  I'm open to collaborating on anything!
 
 
 ### 🔥 GitHub Stats:
